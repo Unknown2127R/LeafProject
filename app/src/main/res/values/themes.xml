@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LeafInstaller.Translucent" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBlurBehindEnabled">true</item>
+        <!-- El fondo (antes líquido, ahora de hojas) se dibuja hasta debajo de la cámara: sin
+             esto, en algunos teléfonos la ventana deja una franja sin pintar junto al recorte. -->
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="colorPrimary">@color/accent_leaf</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Leaf.GlassDialog</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.Leaf.GlassDialog</item>
+        <item name="colorSecondary">@color/accent_leaf</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <!-- Pantalla de instalación: tarjeta sobre la app que estaba abierta -->
+    <style name="Theme.LeafInstaller.Installer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/accent_leaf</item>
+    </style>
+
+    <!-- Diálogos de vidrio: translúcidos, con el fondo desenfocado detrás -->
+    <style name="ThemeOverlay.Leaf.GlassDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">#66262626</item>
+        <item name="colorOnSurface">#FFFFFFFF</item>
+        <item name="colorOnSurfaceVariant">#E0FFFFFF</item>
+        <item name="colorPrimary">#FFFFFFFF</item>
+        <item name="android:backgroundDimAmount">0.15</item>
+        <item name="android:windowBackgroundBlurRadius">70dp</item>
+        <item name="android:windowBlurBehindEnabled">true</item>
+        <item name="android:windowBlurBehindRadius">24dp</item>
+    </style>
+
+    <style name="LeafGlassDialogAnim" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/glass_dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/glass_dialog_exit</item>
+    </style>
+</resources>

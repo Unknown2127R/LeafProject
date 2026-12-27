@@ -1,0 +1,45 @@
+<h2>Leaf Installer</h2>
+<p>An all-in-one manager for your phone: remove unnecessary apps (debloat), install and freeze apps, and browse your files. Everything runs locally; the app does not ask for the internet permission.</p>
+
+<h2>Getting started</h2>
+<p>Leaf uses <b>Shizuku</b> to get elevated permissions without root. On <b>Home</b> you will see its status: if Shizuku is not installed, not running or missing the permission, the button under "Other options" guides you through each case.</p>
+
+<h2>The tabs</h2>
+<ul>
+<li><b>Home</b>: Shizuku status and quick access.</li>
+<li><b>Debloat</b>: lists system apps with their risk level and splits them into Active, Frozen and Removed.</li>
+<li><b>Apps</b>: install APK, XAPK, APKS or APKM files and list your user apps.</li>
+<li><b>Files</b>: browse, compress, extract, encrypt, copy, move and edit.</li>
+<li><b>Settings</b>: language, customize the interface, this README and Premium.</li>
+</ul>
+
+<h2>Debloat: how an app is removed</h2>
+<p>Since Android 16, <b>pm uninstall</b> is usually blocked for system apps without root. That is why "Remove (automatic)" tries a sequence and stops at the first step that works:</p>
+<ul>
+<li><b>1 · Uninstall</b> for user 0 (the APK stays in the system).</li>
+<li><b>2 · Disable</b> with pm disable-user, if uninstalling fails.</li>
+<li><b>3 · Freeze</b>, if that fails too: it restricts background activity, suspends the app and stops its process so it doesn't use RAM.</li>
+</ul>
+<p>Everything is reversible: an uninstalled app comes back from <b>Removed</b> (Reinstall), and a disabled or frozen one from <b>Frozen</b> (Restore).</p>
+
+<h2>Risk levels</h2>
+<p><b>Safe</b>, <b>Caution</b>, <b>Expert</b> and <b>Dangerous</b>. Risk is calculated on your own phone: your launcher, keyboard, SMS and calling apps and the system WebView always show as Dangerous. When in doubt, freeze before uninstalling.</p>
+
+<h2>Freezing by levels</h2>
+<p>In an app's menu, "Freeze…" offers five levels, from least to most aggressive: stop, restrict background, suspend, disable and hide. Each one has its own command to undo it.</p>
+
+<h2>Premium</h2>
+<p>Premium unlocks accent colors and blur control. It is activated by installing the "key" APK (com.leaf.installer.key). Tap <b>Activate Premium</b> in Settings, pick the key file and Leaf installs it for you.</p>
+
+<h2>Appearance</h2>
+<p>The default theme, <b>Cristal</b> (glass), is fully transparent with no tint. Under "Customize interface" you can pick other themes, turn on the animated liquid background and adjust radii and blur. Touching a panel makes a liquid drop appear, which dissolves when you let go.</p>
+
+<h2>Language</h2>
+<p>Settings → Language: Español, English or Deutsch. The change applies instantly to the whole app.</p>
+
+<h2>If something goes wrong</h2>
+<ul>
+<li>If the app closes, the next time you open it you will see a report with the cause and a button to copy it.</li>
+<li>If Shizuku stops (for example after a reboot), start it again from its own app.</li>
+<li>Removing critical system apps can leave the phone unusable. Don't touch those marked Dangerous unless you know how to recover them.</li>
+</ul>

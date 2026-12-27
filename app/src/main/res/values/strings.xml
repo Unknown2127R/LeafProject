@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leaf Installer</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_debloat">Debloat</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_files">Archivos</string>
+</resources>

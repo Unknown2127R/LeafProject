@@ -1,0 +1,21 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/CodeOnTheGoProjects/LeafInstaller/app/src/main/java/com/leaf/installer/data/adb/AdbConnectionManager.kt",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 3033,
+          "line": 81
+        },
+        "start": {
+          "column": 1,
+          "index": 3033,
+          "line": 81
+        }
+      }
+    }
+  ],
+  "projectPath": "/storage/emulated/0/CodeOnTheGoProjects/LeafInstaller",
+  "selectedFile": "/storage/emulated/0/CodeOnTheGoProjects/LeafInstaller/app/src/main/java/com/leaf/installer/data/adb/AdbConnectionManager.kt"
+}

@@ -1,0 +1,8 @@
+<resources>
+    <color name="glass_window_tint">#B30C1A12</color>
+    <color name="glass_card_surface">#26EFFFF4</color>
+    <color name="glass_card_stroke">#40BBF7D0</color>
+    <color name="text_primary">#E8F5EC</color>
+    <color name="text_secondary">#9DB5A5</color>
+    <color name="accent_leaf">#4ADE80</color>
+</resources>

@@ -1,0 +1,505 @@
+# Leaf Installer — Spanish source -> de
+Sin ApplicationInfo	Keine ApplicationInfo
+No existe: {0}	Existiert nicht: {0}
+ZIP inválido	Ungültige ZIP-Datei
+Entrada ZIP fuera de destino: {0}	ZIP-Eintrag außerhalb des Ziels: {0}
+No es archivo	Keine Datei
+Archivo demasiado grande para editar (>{0} bytes)	Datei zu groß zum Bearbeiten (>{0} Bytes)
+No se pudo guardar {0}	{0} konnte nicht gespeichert werden
+{0}/{1} (copia){2}	{0}/{1} (Kopie){2}
+La carpeta no existe	Der Ordner existiert nicht
+No es una carpeta	Kein Ordner
+Sin acceso a esta carpeta	Kein Zugriff auf diesen Ordner
+ADB no disponible	ADB nicht verfügbar
+Nombre no válido	Ungültiger Name
+Ya existe	Existiert bereits
+No se pudo crear la carpeta	Ordner konnte nicht erstellt werden
+No se pudo crear el archivo	Datei konnte nicht erstellt werden
+Ya existe un elemento con ese nombre	Ein Element mit diesem Namen existiert bereits
+No se pudo renombrar	Umbenennen fehlgeschlagen
+No se pudieron borrar {0} elemento(s)	{0} Element(e) konnten nicht gelöscht werden
+No se puede copiar una carpeta dentro de sí misma	Ein Ordner kann nicht in sich selbst kopiert werden
+Fallaron {0} elemento(s): {1}	{0} Element(e) fehlgeschlagen: {1}
+No se pudo crear {0}	{0} konnte nicht erstellt werden
+Shizuku no está listo. Actívalo desde Inicio.	Shizuku ist nicht bereit. Aktiviere es unter Start.
+Sin privilegios	Keine Berechtigungen
+Fallo de conexión ADB tras {0} intentos	ADB-Verbindung nach {0} Versuchen fehlgeschlagen
+Android 17 bloqueó pm uninstall para apps de sistema (solo root). 	Android 17 hat pm uninstall für System-Apps blockiert (nur Root). 
+Se intentará deshabilitar (pm disable-user) como alternativa de debloat.	Als Debloat-Alternative wird das Deaktivieren (pm disable-user) versucht.
+Este fabricante/Android 17 no permite deshabilitar apps de sistema vía pm. 	Dieser Hersteller bzw. Android 17 erlaubt das Deaktivieren von System-Apps über pm nicht. 
+Prueba Suspender, Ocultar o Force-stop.	Versuche Suspendieren, Ausblenden oder Force-Stop.
+Android no deja que el shell deshabilite esta app (la protege el sistema). 	Android erlaubt der Shell nicht, diese App zu deaktivieren (sie ist vom System geschützt). 
+La protege una política del dispositivo (administrador). No se puede quitar.	Sie ist durch eine Geräterichtlinie (Administrator) geschützt und kann nicht entfernt werden.
+Hay una restricción de usuario que impide desinstalarla.	Eine Benutzerbeschränkung verhindert das Deinstallieren.
+El sistema rechazó la desinstalación. Prueba Congelar (Suspender/Ocultar) en vez de desinstalar.	Das System hat die Deinstallation abgelehnt. Versuche Einfrieren (Suspendieren/Ausblenden) statt Deinstallieren.
+La app ya no está instalada para el usuario 0.	Die App ist für Benutzer 0 nicht mehr installiert.
+El sistema no reconoce ese paquete.	Das System erkennt dieses Paket nicht.
+Error desconocido	Unbekannter Fehler
+{0} (código {1})	{0} (Code {1})
+Fallo de conexión ADB	ADB-Verbindung fehlgeschlagen
+No se pudo listar paquetes	Pakete konnten nicht aufgelistet werden
+Nombre de paquete inválido	Ungültiger Paketname
+Usa Congelar → Suspender u Ocultar.	Nutze Einfrieren → Suspendieren oder Ausblenden.
+Fallo disable-user	disable-user fehlgeschlagen
+Deshabilitado: {0}	Deaktiviert: {0}
+El sistema no aplicó el cambio. {0}	Das System hat die Änderung nicht übernommen. {0}
+Sin respuesta de pm.	Keine Antwort von pm.
+Habilitado: {0}	Aktiviert: {0}
+Desinstalado para usuario 0: {0}	Für Benutzer 0 deinstalliert: {0}
+Se ejecutó, pero {0} sigue instalada (posible update de app de sistema): 	Der Befehl lief, aber {0} ist noch installiert (möglicherweise ein System-App-Update): 
+vuelve a desinstalar para quitar la versión base.	deinstalliere erneut, um die Basisversion zu entfernen.
+Android 17 bloqueó uninstall; deshabilitada como debloat: {0} 	Android 17 hat die Deinstallation blockiert; als Debloat deaktiviert: {0} 
+(usa Habilitar o Reinstalar para revertir)	(mit Aktivieren oder Neu installieren rückgängig machen)
+Android 17 bloqueó uninstall y disable; ocultada (hide): {0}. 	Android 17 hat Deinstallieren und Deaktivieren blockiert; ausgeblendet (hide): {0}. 
+Usa «Mostrar» (unhide) para revertir.	Mit «Einblenden» (unhide) rückgängig machen.
+Android 17 bloqueó uninstall de system apps. 	Android 17 hat das Deinstallieren von System-Apps blockiert. 
+Disable y Hide también fallaron. 	Deaktivieren und Ausblenden sind ebenfalls fehlgeschlagen. 
+Prueba Congelar → Suspender o Force-stop. 	Versuche Einfrieren → Suspendieren oder Force-Stop. 
+Detalle: {0}	Details: {0}
+Reinstalado: {0}	Neu installiert: {0}
+No se pudo reinstalar {0}	{0} konnte nicht neu installiert werden
+El sistema dijo OK pero {0} no aparece instalada.	Das System meldete OK, aber {0} erscheint nicht als installiert.
+Desinstalada para el usuario 0: {0}	Für Benutzer 0 deinstalliert: {0}
+Deshabilitada: {0}	Deaktiviert: {0}
+Ningún método funcionó. 	Keine Methode hat funktioniert. 
+Desinstalar: {0}. 	Deinstallieren: {0}. 
+falló	fehlgeschlagen
+Deshabilitar: {0}. 	Deaktivieren: {0}. 
+Congelar: {0}	Einfrieren: {0}
+segundo plano restringido	Hintergrund eingeschränkt
+standby restringido	Standby eingeschränkt
+proceso detenido	Prozess gestoppt
+Congelada: {0} ({1})	Eingefroren: {0} ({1})
+el sistema rechazó suspender, restringir y detener la app	das System hat das Suspendieren, Einschränken und Stoppen der App abgelehnt
+Restaurada: {0}	Wiederhergestellt: {0}
+el sistema no aceptó ninguna orden	das System hat keinen Befehl akzeptiert
+Disable bloqueado (Android 17/OEM); suspendido en su lugar: {0}	Deaktivieren blockiert (Android 17/OEM); stattdessen suspendiert: {0}
+Hide falló; deshabilitado en su lugar: {0}	Ausblenden fehlgeschlagen; stattdessen deaktiviert: {0}
+Suspend falló; force-stop + segundo plano restringido: {0}	Suspendieren fehlgeschlagen; Force-Stop + Hintergrund eingeschränkt: {0}
+Fallo al ejecutar {0}	Fehler beim Ausführen von {0}
+Force-stop aplicado: {0}	Force-Stop angewendet: {0}
+Deshabilitado (disable-user): {0}	Deaktiviert (disable-user): {0}
+Oculto (hide): {0}	Ausgeblendet (hide): {0}
+Visible de nuevo (unhide): {0}	Wieder sichtbar (unhide): {0}
+Suspendido: {0}	Suspendiert: {0}
+Suspensión quitada: {0}	Suspendierung aufgehoben: {0}
+Segundo plano restringido: {0}	Hintergrund eingeschränkt: {0}
+Segundo plano permitido: {0}	Hintergrund erlaubt: {0}
+El comando terminó con código {0}	Der Befehl endete mit Code {0}
+Shizuku listo	Shizuku bereit
+Sin privilegios elevados	Keine erhöhten Berechtigungen
+Shizuku no está listo	Shizuku ist nicht bereit
+Shizuku no listo: {0}	Shizuku nicht bereit: {0}
+newProcess inaccesible	newProcess nicht erreichbar
+Fallo Shizuku	Shizuku-Fehler
+Premium activo ✓	Premium aktiv ✓
+Modo Demo (límites activos)	Demo-Modus (Limits aktiv)
+Gratis / sin desbloquear	Kostenlos / nicht freigeschaltet
+Bóvedas y archivos ilimitados	Unbegrenzte Tresore und Dateien
+Demo: máximo {0} bóveda y {1} archivos por bóveda	Demo: höchstens {0} Tresor und {1} Dateien pro Tresor
+Análisis de dispositivo	Geräteanalyse
+Detecta cuellos de botella de software y ofrece recomendaciones locales.	Erkennt Software-Engpässe und gibt lokale Empfehlungen.
+Estado: comprobando Premium...	Status: Premium wird geprüft...
+Ejecutar análisis local	Lokale Analyse starten
+Esta función requiere Premium. Instala la llave com.leaf.installer.key	Diese Funktion erfordert Premium. Installiere den Schlüssel com.leaf.installer.key
+Premium activo ✓ — Análisis disponible	Premium aktiv ✓ — Analyse verfügbar
+🔒 Requiere Premium — Instala la APK llave para desbloquear	🔒 Erfordert Premium — Installiere die Schlüssel-APK zum Freischalten
+Analizando dispositivo...	Gerät wird analysiert...
+Análisis completado	Analyse abgeschlossen
+RAM baja ({0} MB libres). Considera congelar o forzar el cierre de apps en segundo plano.	Wenig RAM ({0} MB frei). Erwäge, Hintergrund-Apps einzufrieren oder zwangsweise zu beenden.
+Almacenamiento crítico ({0} GB libres). Desinstala apps grandes o limpia caché.	Kritischer Speicher ({0} GB frei). Deinstalliere große Apps oder leere den Cache.
+Apps grandes detectadas. Revisa las de mayor tamaño y desinstala las que no uses.	Große Apps erkannt. Prüfe die größten und deinstalliere, was du nicht nutzt.
+Usa la sección Debloat para desactivar bloatware del sistema de forma segura.	Nutze den Bereich Debloat, um System-Bloatware sicher zu deaktivieren.
+Congelar apps (pm disable-user) reduce consumo de batería y RAM sin desinstalar.	Apps einzufrieren (pm disable-user) senkt Akku- und RAM-Verbrauch, ohne zu deinstallieren.
+Dormir apps agresivamente con 'app standby' o force-stop ayuda en dispositivos con poca RAM.	Apps per „app standby“ oder Force-Stop konsequent schlafen zu legen hilft auf Geräten mit wenig RAM.
+Memoria RAM	Arbeitsspeicher (RAM)
+Total: {0} MB\nDisponible: {1} MB\nUso aproximado: {2}%	Gesamt: {0} MB\nVerfügbar: {1} MB\nUngefähre Nutzung: {2}%
+Almacenamiento interno	Interner Speicher
+Total: {0} GB\nLibre: {1} GB	Gesamt: {0} GB\nFrei: {1} GB
+Apps de usuario más pesadas (APK)	Größte Nutzer-Apps (APK)
+Recomendaciones	Empfehlungen
+Selecciona APK / XAPK / APKS / APKM	APK / XAPK / APKS / APKM auswählen
+Necesitas Shizuku activo	Shizuku muss aktiv sein
+Cargando…	Lädt…
+{0} apps de usuario	{0} Nutzer-Apps
+Desinstalar (user 0)	Deinstallieren (Benutzer 0)
+Deshabilitar	Deaktivieren
+Habilitar	Aktivieren
+Ocultar	Ausblenden
+Mostrar	Einblenden
+Fallo: {0}	Fehler: {0}
+Preparando archivo…	Datei wird vorbereitet…
+No se pudo abrir el archivo	Datei konnte nicht geöffnet werden
+Error al leer: {0}	Lesefehler: {0}
+Instalando…	Installiere…
+Instalado correctamente.	Erfolgreich installiert.
+No se pudo instalar: {0}	Installation fehlgeschlagen: {0}
+eliminada	entfernt
+deshabilitada	deaktiviert
+congelada	eingefroren
+activa	aktiv
+Activas	Aktiv
+Congeladas	Eingefroren
+Eliminadas	Entfernt
+Shizuku listo · {0}. Toca una app para ver opciones.	Shizuku bereit · {0}. Tippe auf eine App für Optionen.
+Shizuku no listo: puedes explorar, pero para actuar actívalo desde Inicio.	Shizuku nicht bereit: Du kannst stöbern, aber zum Handeln aktiviere es unter Start.
+Cargando apps…	Apps werden geladen…
+Activas ({0})	Aktiv ({0})
+Congeladas ({0})	Eingefroren ({0})
+Eliminadas ({0})	Entfernt ({0})
+No se encontraron apps.	Keine Apps gefunden.
+No hay apps eliminadas para el usuario 0.	Es gibt keine entfernten Apps für Benutzer 0.
+No hay apps congeladas.	Es gibt keine eingefrorenen Apps.
+Sin resultados.	Keine Ergebnisse.
+Reinstalar (usuario 0)	Neu installieren (Benutzer 0)
+Ver información	Infos anzeigen
+Restaurar (descongelar)	Wiederherstellen (auftauen)
+Quitar (automático)	Entfernen (automatisch)
+Congelar…	Einfrieren…
+Riesgo: {0}	Risiko: {0}
+Cerrar	Schließen
+PELIGRO: quitar esto puede dejar el teléfono sin funcionar (sin pantalla de inicio, sin llamadas o sin arrancar). No lo hagas salvo que sepas cómo recuperarlo.	GEFAHR: Das Entfernen kann das Telefon unbrauchbar machen (kein Startbildschirm, keine Anrufe oder kein Start mehr). Tu es nur, wenn du weißt, wie man es wiederherstellt.
+Solo para usuarios avanzados: puede romper funciones del sistema. Considera Congelar primero, que es reversible.	Nur für fortgeschrittene Nutzer: Es kann Systemfunktionen beschädigen. Erwäge zuerst Einfrieren, das ist umkehrbar.
+No hay datos de esta app. Prueba primero con Congelar.	Zu dieser App liegen keine Daten vor. Versuche zuerst Einfrieren.
+Quitar {0}	{0} entfernen
+Se prueba en orden:\n1 · Desinstalar para el usuario 0\n2 · Si falla, deshabilitar\n3 · Si también falla, congelar para que no gaste RAM\n\nTodo es reversible: la encontrarás en Eliminadas o Congeladas.	Reihenfolge der Versuche:\n1 · Für Benutzer 0 deinstallieren\n2 · Bei Fehler deaktivieren\n3 · Schlägt auch das fehl, einfrieren, damit kein RAM verbraucht wird\n\nAlles ist umkehrbar: Du findest die App unter Entfernt oder Eingefroren.
+Quitar	Entfernen
+¿Seguro?	Sicher?
+{0} está marcada como PELIGROSA. Confirma que entiendes el riesgo.	{0} ist als GEFÄHRLICH markiert. Bestätige, dass du das Risiko verstehst.
+Sí, quitar	Ja, entfernen
+Cancelar	Abbrechen
+Quedó desinstalada. Puedes reinstalarla desde la pestaña Eliminadas.	Sie wurde deinstalliert. Du kannst sie im Tab Entfernt neu installieren.
+No se pudo desinstalar, así que quedó deshabilitada. Está en la pestaña Congeladas.	Sie ließ sich nicht deinstallieren und wurde deshalb deaktiviert. Sie ist im Tab Eingefroren.
+No se pudo desinstalar ni deshabilitar, así que quedó congelada: suspendida y sin gastar RAM. Está en la pestaña Congeladas.	Sie ließ sich weder deinstallieren noch deaktivieren und wurde deshalb eingefroren: suspendiert und ohne RAM-Verbrauch. Sie ist im Tab Eingefroren.
+Restaurando {0}…	{0} wird wiederhergestellt…
+Congelar {0}	{0} einfrieren
+Calculando hash…	Hash wird berechnet…
+No se pudo leer la información: {0}	Informationen konnten nicht gelesen werden: {0}
+Nombre: {0}	Name: {0}
+Paquete: {0}	Paket: {0}
+Versión: {0} ({1})	Version: {0} ({1})
+Peso del APK: {0}	APK-Größe: {0}
+ (base + {0} splits)	 (Basis + {0} Splits)
+SDK mínimo / objetivo: {0} / {1}	Min.- / Ziel-SDK: {0} / {1}
+Tipo: {0}{1}	Typ: {0}{1}
+sistema	System
+usuario	Nutzer
+ (actualizada)	 (aktualisiert)
+Ruta: {0}	Pfad: {0}
+Firma (SHA-256 del certificado):	Signatur (SHA-256 des Zertifikats):
+Hash del APK (SHA-256):	APK-Hash (SHA-256):
+Información	Informationen
+1 · Desinstalar	1 · Deinstallieren
+Quitarla para el usuario 0	Für Benutzer 0 entfernen
+2 · Deshabilitar	2 · Deaktivieren
+Si falla desinstalar: pm disable-user	Wenn Deinstallieren fehlschlägt: pm disable-user
+3 · Congelar	3 · Einfrieren
+Si falla todo: suspender y detener para que no gaste RAM	Wenn alles fehlschlägt: suspendieren und stoppen, damit kein RAM verbraucht wird
+Quitando {0}	{0} wird entfernt
+Carpeta	Ordner
+No hay APK / XAPK / APKS / APKM en esta carpeta	In diesem Ordner gibt es keine APK-/XAPK-/APKS-/APKM-Dateien
+Carpeta vacía	Leerer Ordner
+Instalar	Installieren
+{0}\n\n¿Instalar este paquete con Shizuku?	{0}\n\nDieses Paket mit Shizuku installieren?
+Shizuku no está listo. Ve a Inicio y actívalo.	Shizuku ist nicht bereit. Gehe zu Start und aktiviere es.
+Instalado correctamente	Erfolgreich installiert
+Borrar instalador	Installer löschen
+¿Borrar {0} del almacenamiento?	{0} aus dem Speicher löschen?
+Borrar	Löschen
+Conservar	Behalten
+Abre la app Shizuku e iníciala (ADB o root).	Öffne die Shizuku-App und starte sie (ADB oder Root).
+Shizuku ya está listo.	Shizuku ist bereits bereit.
+Estado: Shizuku listo	Status: Shizuku bereit
+Estado: Shizuku corriendo · falta permiso	Status: Shizuku läuft · Berechtigung fehlt
+Estado: Shizuku instalado · no está activo	Status: Shizuku installiert · nicht aktiv
+Estado: Shizuku no instalado	Status: Shizuku nicht installiert
+Conceder permiso Shizuku	Shizuku-Berechtigung erteilen
+Abrir / activar Shizuku	Shizuku öffnen / aktivieren
+Instalar Shizuku	Shizuku installieren
+Inicio	Start
+Archivos	Dateien
+Ajustes	Einstellungen
+Preparando la llave Premium…	Premium-Schlüssel wird vorbereitet…
+No se pudo leer el archivo.	Datei konnte nicht gelesen werden.
+Llave instalada. Premium activado.	Schlüssel installiert. Premium aktiviert.
+IDIOMA	SPRACHE
+Cambia el idioma de toda la app al instante.	Ändert die Sprache der gesamten App sofort.
+Personalizar interfaz	Oberfläche anpassen
+Tema, colores, radios y blur	Thema, Farben, Radien und Blur
+Guía rápida de Leaf Installer	Kurzanleitung zu Leaf Installer
+Bóvedas y archivos ilimitados, selector de colores, control de blur y análisis del dispositivo.	Unbegrenzte Tresore und Dateien, Farbwähler, Blur-Steuerung und Geräteanalyse.
+Premium ya está activo.	Premium ist bereits aktiv.
+Activar Premium	Premium aktivieren
+Atrás	Zurück
+Color primario	Primärfarbe
+Color secundario	Sekundärfarbe
+Color terciario	Tertiärfarbe
+Colores	Farben
+Colores (Premium 🔒)	Farben (Premium 🔒)
+Color picker y blur requieren Premium.\nInstala la APK llave (com.leaf.installer.key).	Farbwähler und Blur erfordern Premium.\nInstalliere die Schlüssel-APK (com.leaf.installer.key).
+Nombre del archivo (sin extensión)	Dateiname (ohne Endung)
+Formato	Format
+Nivel de compresión	Komprimierungsstufe
+Contraseña (opcional, AES-256)	Passwort (optional, AES-256)
+Repite la contraseña	Passwort wiederholen
+Apps · Instalar / Congelar	Apps · Installieren / Einfrieren
+Instala APKs vía ADB/Shizuku y congela apps en distintos grados (disable, force-stop, hide).	Installiert APKs über ADB/Shizuku und friert Apps in verschiedenen Stufen ein (disable, force-stop, hide).
+Instalar APK (selector)	APK installieren (Auswahl)
+Listar apps de usuario (para congelar)	Nutzer-Apps auflisten (zum Einfrieren)
+Elige una acción arriba.	Wähle oben eine Aktion.
+Toca una app para ver sus opciones.	Tippe auf eine App, um ihre Optionen zu sehen.
+Buscar por nombre o paquete	Nach Name oder Paket suchen
+Guardar	Speichern
+Buscar	Suchen
+Ajuste de línea	Zeilenumbruch
+Reemplazar por	Ersetzen durch
+Reemplazar	Ersetzen
+Todo	Alle
+Leaf necesita Acceso a todos los archivos para explorar y editar tu almacenamiento.	Leaf benötigt Zugriff auf alle Dateien, um deinen Speicher zu durchsuchen und zu bearbeiten.
+Conceder acceso	Zugriff erteilen
+↑ Subir	↑ Hoch
+Ubicaciones	Orte
++ Nuevo	+ Neu
+Pegar	Einfügen
+Ordenar	Sortieren
+Ocultos	Versteckt
+Comprimir	Komprimieren
+Extraer	Entpacken
+Cifrar	Verschlüsseln
+Descifrar	Entschlüsseln
+Copiar	Kopieren
+Mover	Verschieben
+Renombrar	Umbenennen
+Gestor todo-en-uno · Debloat · ADB · Archivos · Vault	Alles-in-einem-Manager · Debloat · ADB · Dateien · Tresor
+Estado: comprobando ADB...	Status: ADB wird geprüft...
+ADB propio	Eigenes ADB
+Se empareja una sola vez. Funciona en el propio teléfono, sin internet (necesita Wi-Fi conectado).	Nur einmal koppeln. Funktioniert auf dem Telefon selbst, ohne Internet (WLAN muss verbunden sein).
+1 · Emparejar ADB (con notificación)	1 · ADB koppeln (mit Benachrichtigung)
+2 · Conectar ADB ahora	2 · ADB jetzt verbinden
+Permitir autoactivación (WRITE_SECURE_SETTINGS)	Automatische Aktivierung erlauben (WRITE_SECURE_SETTINGS)
+Conectar ADB al encender el teléfono	ADB beim Einschalten des Telefons verbinden
+Otras opciones	Weitere Optionen
+Usar Shizuku (alternativa)	Shizuku verwenden (Alternative)
+Análisis de dispositivo (Premium)	Geräteanalyse (Premium)
+Módulos	Module
+• Debloat (estilo Canta)\n• Instalar / congelar apps (estilo App Manager)\n• Archivos: comprimir, ver, editar, encriptar (estilo zArchiver)\n• Vault: base de datos local tipo KeePass	• Debloat (im Stil von Canta)\n• Apps installieren / einfrieren (im Stil von App Manager)\n• Dateien: komprimieren, ansehen, bearbeiten, verschlüsseln (im Stil von zArchiver)\n• Tresor: lokale Datenbank im KeePass-Stil
+Colores, radios y blur. Los controles avanzados requieren Premium.	Farben, Radien und Blur. Erweiterte Steuerung erfordert Premium.
+Hojas animadas (desactívalas para ver el fondo del sistema)	Animiertes Blätter-Hintergrund (ausschalten, um das System-Hintergrundbild zu sehen)
+Presets	Vorlagen
+Colores (Premium)	Farben (Premium)
+Primario	Primär
+Secundario	Sekundär
+Terciario	Tertiär
+Radio de esquinas (dp)	Eckenradius (dp)
+Aplicar y volver	Anwenden und zurück
+Volver sin guardar	Zurück ohne Speichern
+Vault	Tresor
+Bóvedas cifradas locales estilo KeePassDX	Lokale verschlüsselte Tresore im Stil von KeePassDX
+Estado: —	Status: —
+Demo: 1 bóveda · 5 archivos	Demo: 1 Tresor · 5 Dateien
+Bóvedas: 0	Tresore: 0
+Tus bóvedas	Deine Tresore
+Aún no hay bóvedas. Crea una para empezar.	Es gibt noch keine Tresore. Erstelle einen, um zu beginnen.
+Activar modo demo (sin pago)	Demo-Modus aktivieren (ohne Zahlung)
+Crear bóveda nueva	Neuen Tresor erstellen
+Premium (APK llave com.leaf.installer.key):\nbóvedas y archivos ilimitados, color picker, blur y análisis de dispositivo.	Premium (Schlüssel-APK com.leaf.installer.key):\nunbegrenzte Tresore und Dateien, Farbwähler, Blur und Geräteanalyse.
+Es tu launcher (pantalla de inicio) actual	Es ist dein aktueller Launcher (Startbildschirm)
+Es tu teclado activo: sin él no podrás escribir	Es ist deine aktive Tastatur: ohne sie kannst du nicht tippen
+Es tu app de SMS predeterminada	Es ist deine Standard-SMS-App
+Es tu app de llamadas predeterminada	Es ist deine Standard-Telefon-App
+Es el WebView del sistema: muchas apps lo usan para mostrar contenido	Es ist die System-WebView: viele Apps nutzen sie, um Inhalte anzuzeigen
+App instalada por el usuario	Vom Nutzer installierte App
+Corre con el UID del sistema: forma parte del núcleo de Android o del fabricante	Läuft mit der System-UID: Sie gehört zum Kern von Android oder des Herstellers
+Overlay de recursos (tema o adaptación del fabricante): puede cambiar la apariencia o el comportamiento del sistema	Ressourcen-Overlay (Theme oder Herstelleranpassung): kann Aussehen oder Verhalten des Systems ändern
+App persistente: el sistema la mantiene siempre en ejecución porque otras partes dependen de ella	Persistente App: Das System hält sie ständig am Laufen, weil andere Teile von ihr abhängen
+Componente base de Android sin datos concretos: investiga antes de quitarla	Android-Basiskomponente ohne konkrete Daten: Informiere dich, bevor du sie entfernst
+App de sistema sin información. Prueba primero con Congelar (reversible)	System-App ohne Informationen. Versuche zuerst Einfrieren (umkehrbar)
+Proveedor de datos del sistema (contactos, medios, ajustes, telefonía…): otras apps dependen de él	Systemdaten-Anbieter (Kontakte, Medien, Einstellungen, Telefonie…): Andere Apps hängen davon ab
+Componente interno del sistema	Interne Systemkomponente
+Pila de red: sin ella se rompe la conectividad	Netzwerk-Stack: Ohne ihn bricht die Verbindung zusammen
+Interfaz del sistema	Systemoberfläche
+Alertas de emergencia (algunos países las exigen)	Notfallwarnungen (in manchen Ländern vorgeschrieben)
+Servicio del sistema	Systemdienst
+Componente del chipset Qualcomm: puede afectar a datos móviles, GPS o cámara	Qualcomm-Chipsatz-Komponente: kann mobile Daten, GPS oder Kamera beeinträchtigen
+Componente del chipset MediaTek: puede afectar a datos móviles, GPS o cámara	MediaTek-Chipsatz-Komponente: kann mobile Daten, GPS oder Kamera beeinträchtigen
+Componente del fabricante del chip	Komponente des Chipherstellers
+Núcleo de Android	Android-Kern
+Es el usuario shell: sin él deja de funcionar ADB	Es ist der Shell-Benutzer: Ohne ihn funktioniert ADB nicht mehr
+Teléfono y datos móviles	Telefon und mobile Daten
+Ajustes del sistema	Systemeinstellungen
+Gestor de permisos	Berechtigungsverwaltung
+Almacén de claves y certificados	Schlüssel- und Zertifikatspeicher
+Acceso al almacenamiento externo	Zugriff auf externen Speicher
+Gestor de llamadas	Anrufverwaltung
+Proveedor de ubicación	Standortanbieter
+Dispositivos de entrada	Eingabegeräte
+Bluetooth deja de funcionar	Bluetooth funktioniert nicht mehr
+NFC y pagos sin contacto dejan de funcionar	NFC und kontaktloses Bezahlen funktionieren nicht mehr
+Pantalla de llamadas	Anrufbildschirm
+Información médica y de emergencia	Medizinische und Notfallinformationen
+Instalador de apps del sistema	System-App-Installer
+Selector de archivos del sistema: muchas apps lo usan	System-Dateiauswahl: Viele Apps nutzen sie
+Teclado de AOSP	AOSP-Tastatur
+Launcher de AOSP	AOSP-Launcher
+Liberador de espacio del sistema	System-Speicherbereiniger
+Transferencia de archivos por USB (MTP)	USB-Dateiübertragung (MTP)
+Configuración del operador: datos móviles y llamadas por Wi-Fi	Netzbetreiber-Konfiguration: mobile Daten und WLAN-Telefonie
+Inicio de sesión en redes Wi-Fi con portal	Anmeldung bei WLAN-Portalen
+Elemento seguro (pagos NFC)	Secure Element (NFC-Zahlungen)
+Menú SIM del operador	SIM-Menü des Netzbetreibers
+Recorte de fondos de pantalla	Hintergrundbild zuschneiden
+Reloj y alarmas	Uhr und Wecker
+Cámara de AOSP	AOSP-Kamera
+Mensajes de AOSP	AOSP-Nachrichten
+Huevo de Pascua de Android	Android-Osterei
+Servicio de impresión predeterminado	Standard-Druckdienst
+Cola de impresión	Druckwarteschlange
+Proveedor de marcadores	Lesezeichen-Anbieter
+Marcadores preinstalados del fabricante	Vom Hersteller vorinstallierte Lesezeichen
+Salvapantallas básico	Einfacher Bildschirmschoner
+Salvapantallas de fotos	Foto-Bildschirmschoner
+Selector de fondos animados	Auswahl für Live-Hintergründe
+Trazas del sistema para desarrolladores	Systemspuren für Entwickler
+Visor de archivos HTML	HTML-Dateibetrachter
+Ecualizador básico	Einfacher Equalizer
+Grabadora de sonido	Sprachrekorder
+Calendario de AOSP	AOSP-Kalender
+Correo de AOSP	AOSP-E-Mail
+Sincronización Exchange de AOSP	AOSP-Exchange-Synchronisierung
+Calculadora de AOSP	AOSP-Taschenrechner
+Galería de AOSP	AOSP-Galerie
+Reproductor de música de AOSP	AOSP-Musikplayer
+Cuadro de búsqueda de AOSP	AOSP-Suchfeld
+Entrenamiento de "Ok Google"	„Ok Google“-Training
+Servicios de Google Play: notificaciones, inicio de sesión, mapas y muchísimas apps dependen de esto	Google Play-Dienste: Benachrichtigungen, Anmeldung, Karten und sehr viele Apps hängen davon ab
+Marco de servicios de Google	Google Services Framework
+Play Store: sin ella no hay instalaciones ni actualizaciones desde Play	Play Store: Ohne ihn gibt es keine Installationen oder Updates über Play
+Asistente de configuración inicial: quitarlo puede dar problemas tras restablecer el teléfono	Einrichtungsassistent: Das Entfernen kann nach einem Zurücksetzen Probleme verursachen
+Búsqueda y Asistente de Google; algunos launchers dependen de él	Google Suche und Assistant; manche Launcher hängen davon ab
+Servicios extendidos de Android (sugerencias, notificaciones)	Erweiterte Android-Dienste (Vorschläge, Benachrichtigungen)
+Servicios compartidos de Android	Gemeinsame Android-Dienste
+Voz de Google: la usan TalkBack y Maps	Google-Sprachausgabe: wird von TalkBack und Maps genutzt
+Sincronización de contactos con Google	Kontaktsynchronisierung mit Google
+Sincronización de calendario con Google	Kalendersynchronisierung mit Google
+Google Wallet y pagos NFC	Google Wallet und NFC-Zahlungen
+Teléfono de Google	Google Telefon
+Contactos de Google	Google Kontakte
+Mensajes de Google	Google Nachrichten
+Reloj de Google	Google Uhr
+Calendario de Google	Google Kalender
+Google Noticias	Google News
+Files de Google	Files by Google
+Google TV / Películas	Google TV / Filme
+Google Play Música	Google Play Music
+Calculadora de Google	Google Rechner
+Envío de comentarios a Google	Feedback an Google senden
+Inicialización única tras configurar el teléfono	Einmalige Initialisierung nach der Einrichtung des Telefons
+Configuración de socios de Google	Google-Partner-Einrichtung
+Recomendaciones de impresoras	Druckerempfehlungen
+Chrome: si es tu único navegador, tendrás que instalar otro	Chrome: Wenn es dein einziger Browser ist, musst du einen anderen installieren
+Servicio de Bixby	Bixby-Dienst
+Game Optimizing Service: gestiona rendimiento y temperatura en juegos	Game Optimizing Service: steuert Leistung und Temperatur in Spielen
+Consejos de Samsung	Samsung-Tipps
+Centro de stickers	Sticker-Center
+Instalador de Galaxy Wearable	Galaxy-Wearable-Installer
+Modos y rutinas	Modi und Abläufe
+Teléfono de Samsung	Samsung Telefon
+Mensajes de Samsung	Samsung Nachrichten
+Contactos de Samsung	Samsung Kontakte
+Reloj de Samsung	Samsung Uhr
+One UI Home (launcher de Samsung)	One UI Home (Samsung-Launcher)
+Telemetría de MIUI	MIUI-Telemetrie
+Servicio de anuncios de MIUI	MIUI-Werbedienst
+GetApps (tienda de Xiaomi)	GetApps (Xiaomi-Store)
+Informes de errores de MIUI	MIUI-Fehlerberichte
+Servicios de apps rápidas	Dienste für Schnell-Apps
+Mi Música	Mi Music
+Servicio de juegos de Xiaomi	Xiaomi-Spieldienst
+Páginas amarillas de MIUI	MIUI Gelbe Seiten
+Clima de MIUI	MIUI Wetter
+Notas de MIUI	MIUI Notizen
+Copia de seguridad en Mi Cloud	Mi-Cloud-Sicherung
+Servicio de notificaciones push de Xiaomi	Xiaomi-Push-Benachrichtigungsdienst
+Galería de MIUI	MIUI Galerie
+Gestor de archivos de MIUI	MIUI Dateimanager
+Seguridad de MIUI: gestiona permisos, batería y autoinicio	MIUI Sicherheit: verwaltet Berechtigungen, Akku und Autostart
+Launcher de MIUI	MIUI-Launcher
+Servicio de rendimiento y energía de MIUI	MIUI-Leistungs- und Energiedienst
+Facebook App Manager (instalador en segundo plano)	Facebook App Manager (Hintergrund-Installer)
+Servicios de Facebook	Facebook-Dienste
+Activación de Netflix	Netflix-Aktivierung
+SwiftKey (teclado)	SwiftKey (Tastatur)
+Nivel 1 · Detener (force-stop)	Stufe 1 · Stoppen (force-stop)
+Cierra el proceso ahora. La app sigue instalada y puede volver a arrancar al abrirla o por otra app.	Beendet den Prozess jetzt. Die App bleibt installiert und kann beim Öffnen oder durch eine andere App wieder starten.
+Nivel 2 · Restringir segundo plano	Stufe 2 · Hintergrund einschränken
+Le prohíbe correr en segundo plano (appops). Se abre normal, pero no gasta batería ni datos cuando no la usas.	Verbietet das Laufen im Hintergrund (appops). Sie öffnet sich normal, verbraucht aber keinen Akku und keine Daten, wenn du sie nicht nutzt.
+Nivel 3 · Suspender	Stufe 3 · Suspendieren
+pm suspend: el icono se ve gris, no se puede abrir y no manda notificaciones. Los datos se conservan.	pm suspend: Das Symbol wird grau, die App lässt sich nicht öffnen und sendet keine Benachrichtigungen. Die Daten bleiben erhalten.
+Nivel 4 · Deshabilitar	Stufe 4 · Deaktivieren
+pm disable-user: la app no arranca ni responde a otras apps. En Android 17/OEM a veces está bloqueado; se intenta Suspender como fallback.	pm disable-user: Die App startet nicht und reagiert nicht auf andere Apps. Unter Android 17/OEM ist das manchmal blockiert; als Ersatz wird Suspendieren versucht.
+Nivel 5 · Ocultar (el más agresivo)	Stufe 5 · Ausblenden (am radikalsten)
+pm hide: el sistema la trata como no instalada para el usuario. Si falla, se intenta disable-user.	pm hide: Das System behandelt sie für den Benutzer als nicht installiert. Bei Fehler wird disable-user versucht.
+↩ Permitir segundo plano	↩ Hintergrund erlauben
+Quita la restricción del nivel 2.	Hebt die Einschränkung von Stufe 2 auf.
+↩ Quitar suspensión	↩ Suspendierung aufheben
+Revierte el nivel 3.	Macht Stufe 3 rückgängig.
+↩ Habilitar	↩ Aktivieren
+Reactiva un paquete deshabilitado (revierte el nivel 4).	Reaktiviert ein deaktiviertes Paket (macht Stufe 4 rückgängig).
+↩ Mostrar	↩ Einblenden
+pm unhide: revierte el nivel 5.	pm unhide: macht Stufe 5 rückgängig.
+pm disable-user — reversible	pm disable-user — umkehrbar
+Reactiva el paquete	Reaktiviert das Paket
+Desinstalar (usuario 0)	Deinstallieren (Benutzer 0)
+pm uninstall -k --user 0. En Android 17 (system) hace fallback a disable-user / hide	pm uninstall -k --user 0. Unter Android 17 (System) wird auf disable-user / hide ausgewichen
+Reinstalar (install-existing)	Neu installieren (install-existing)
+pm install-existing — restaura tras uninstall de usuario	pm install-existing — stellt nach einer Benutzer-Deinstallation wieder her
+Seguro	Sicher
+Precaución	Vorsicht
+Experto	Experte
+Peligroso	Gefährlich
+Sin datos	Keine Daten
+Inicia Shizuku desde su app (ADB o root) y vuelve a Leaf.	Starte Shizuku in seiner App (ADB oder Root) und kehre zu Leaf zurück.
+No se pudo abrir la app de Shizuku.	Die Shizuku-App konnte nicht geöffnet werden.
+Shizuku bloqueó la petición. Concede el permiso a Leaf desde la app Shizuku.	Shizuku hat die Anfrage blockiert. Erteile Leaf die Berechtigung in der Shizuku-App.
+No se pudo pedir el permiso de Shizuku.	Die Shizuku-Berechtigung konnte nicht angefragt werden.
+Abrir Shizuku	Shizuku öffnen
+ADB propio (experimental)	Eigenes ADB (experimentell)
+Muestra su tarjeta en Inicio. Todavía está en desarrollo.	Zeigt seine Karte unter Start. Es ist noch in Entwicklung.
+Del tema	Vom Thema
+Blanco	Weiß
+Negro	Schwarz
+Velocidad de animaciones: {0}×	Animationsgeschwindigkeit: {0}×
+Gestor todo en uno · Debloat · Apps · Archivos	Alles-in-einem-Manager · Debloat · Apps · Dateien
+Pensado para funcionar en el propio teléfono, sin internet. Todavía está en desarrollo y no se puede usar.	Soll auf dem Telefon selbst ohne Internet funktionieren. Es ist noch in Entwicklung und kann noch nicht genutzt werden.
+Color del texto	Textfarbe
+Paneles oscuros (se leen bien sobre cualquier fondo)	Dunkle Felder (auf jedem Hintergrund gut lesbar)
+Velocidad de animaciones: 1.0×	Animationsgeschwindigkeit: 1.0×
+0 = sin animaciones · 1 = normal · 10 = diez veces más rápido	0 = keine Animationen · 1 = normal · 10 = zehnmal schneller
+Propio	Eigene
+Empezar	Los geht’s
+Aceptar	OK
+Instaladas	Installiert
+El paquete no es compatible con la arquitectura de este teléfono	Das Paket passt nicht zur Architektur dieses Telefons
+No se encontraron APK válidos en el paquete	Keine gültigen APKs im Paket gefunden
+App instalada, pero falló la copia de los datos OBB	App installiert, aber das Kopieren der OBB-Daten schlug fehl
+¿Quieres instalar esta app?	Möchtest du diese App installieren?
+Cuidado: es una versión anterior a la instalada.	Achtung: Diese Version ist älter als die installierte.
+Actualizar	Aktualisieren
+¿Quieres actualizar esta app?	Möchtest du diese App aktualisieren?
+Android está verificando e instalando…	Android prüft und installiert…
+Copiando… {0} %	Kopieren… {0} %
+Reintentar	Erneut versuchen
+Abrir	Öffnen
+Pulsa atrás para conservar el instalador.	Zurück drücken, um die Datei zu behalten.
+Instalar APK	APK installieren
+Mantén pulsado para elegir varios	Lange drücken, um mehrere zu wählen
+Instalar ({0})	Installieren ({0})
+{0} apps en la fila	{0} Apps in der Warteschlange
+versión anterior	ältere Version
+Se instalarán una detrás de otra.	Sie werden nacheinander installiert.
+Instalar todo	Alle installieren
+Parar al terminar esta	Nach dieser stoppen
+Instaladas {0} de {1}	{0} von {1} installiert
+Borrar instaladores	Installationsdateien löschen
+La llave no es válida para esta copia de Leaf.	Dieser Schlüssel gilt nicht für diese Leaf-Version.
+Los colores de acento y el blur requieren Premium.\nInstala la APK llave (com.leaf.installer.key).	Akzentfarben und Blur benötigen Premium.\nInstalliere die Schlüssel-APK (com.leaf.installer.key).

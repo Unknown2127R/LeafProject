@@ -1,0 +1,45 @@
+<h2>Leaf Installer</h2>
+<p>Gestor todo en uno para tu teléfono: quita apps innecesarias (debloat), instala y congela apps, y explora tus archivos. Todo funciona en local; la app no pide permiso de internet.</p>
+
+<h2>Primeros pasos</h2>
+<p>Leaf usa <b>Shizuku</b> para tener permisos elevados sin root. En <b>Inicio</b> verás el estado: si Shizuku no está instalado, no está activo o falta el permiso, el botón de «Otras opciones» te guía en cada caso.</p>
+
+<h2>Las pestañas</h2>
+<ul>
+<li><b>Inicio</b>: estado de Shizuku y accesos rápidos.</li>
+<li><b>Debloat</b>: lista las apps de sistema con su nivel de riesgo y las separa en Activas, Congeladas y Eliminadas.</li>
+<li><b>Apps</b>: instala APK, XAPK, APKS o APKM y lista tus apps de usuario.</li>
+<li><b>Archivos</b>: explora, comprime, extrae, cifra, copia, mueve y edita.</li>
+<li><b>Ajustes</b>: idioma, personalizar interfaz, este README y Premium.</li>
+</ul>
+
+<h2>Debloat: cómo se quita una app</h2>
+<p>Desde Android 16 la orden <b>pm uninstall</b> suele estar bloqueada para apps de sistema sin root. Por eso «Quitar (automático)» prueba una secuencia y se detiene en el primer paso que funcione:</p>
+<ul>
+<li><b>1 · Desinstalar</b> para el usuario 0 (el APK queda en el sistema).</li>
+<li><b>2 · Deshabilitar</b> con pm disable-user, si desinstalar falla.</li>
+<li><b>3 · Congelar</b>, si también falla: restringe el segundo plano, suspende la app y detiene su proceso para que no gaste RAM.</li>
+</ul>
+<p>Todo es reversible: una app desinstalada vuelve desde <b>Eliminadas</b> (Reinstalar) y una deshabilitada o congelada desde <b>Congeladas</b> (Restaurar).</p>
+
+<h2>Niveles de riesgo</h2>
+<p><b>Seguro</b>, <b>Precaución</b>, <b>Experto</b> y <b>Peligroso</b>. El riesgo se calcula en tu propio teléfono: tu launcher, tu teclado, tu app de SMS y de llamadas y el WebView del sistema siempre salen como Peligroso. Ante la duda, congela antes de desinstalar.</p>
+
+<h2>Congelar por niveles</h2>
+<p>En el menú de una app, «Congelar…» ofrece cinco niveles, de menos a más agresivo: detener, restringir segundo plano, suspender, deshabilitar y ocultar. Cada uno tiene su orden para deshacerlo.</p>
+
+<h2>Premium</h2>
+<p>Premium desbloquea los colores de acento y el control de blur. Se activa instalando la APK «llave» (com.leaf.installer.key). Pulsa <b>Activar Premium</b> en Ajustes, elige el archivo de la llave y Leaf la instala por ti.</p>
+
+<h2>Aspecto</h2>
+<p>El tema predeterminado, <b>Cristal</b>, es totalmente transparente y sin tinte. En «Personalizar interfaz» puedes elegir otros temas, activar el fondo líquido animado y ajustar radios y blur. Al tocar un panel aparece una gota de líquido que se disuelve al soltar.</p>
+
+<h2>Idioma</h2>
+<p>Ajustes → Idioma: Español, English o Deutsch. El cambio se aplica al instante a toda la app.</p>
+
+<h2>Si algo falla</h2>
+<ul>
+<li>Si la app se cierra, al abrirla de nuevo verás un informe con el motivo y un botón para copiarlo.</li>
+<li>Si Shizuku se detiene (por ejemplo al reiniciar), vuelve a iniciarlo desde su app.</li>
+<li>Quitar apps de sistema críticas puede dejar el teléfono inutilizable. No toques las marcadas como Peligroso si no sabes cómo recuperarlas.</li>
+</ul>

@@ -1,0 +1,502 @@
+# Leaf Installer — Spanish source -> en
+Sin ApplicationInfo	No ApplicationInfo
+No existe: {0}	Does not exist: {0}
+ZIP inválido	Invalid ZIP
+Entrada ZIP fuera de destino: {0}	ZIP entry outside destination: {0}
+No es archivo	Not a file
+Archivo demasiado grande para editar (>{0} bytes)	File too large to edit (>{0} bytes)
+No se pudo guardar {0}	Could not save {0}
+{0}/{1} (copia){2}	{0}/{1} (copy){2}
+La carpeta no existe	The folder does not exist
+No es una carpeta	Not a folder
+Sin acceso a esta carpeta	No access to this folder
+ADB no disponible	ADB not available
+Nombre no válido	Invalid name
+Ya existe	Already exists
+No se pudo crear la carpeta	Could not create the folder
+No se pudo crear el archivo	Could not create the file
+Ya existe un elemento con ese nombre	An item with that name already exists
+No se pudo renombrar	Could not rename
+No se pudieron borrar {0} elemento(s)	Could not delete {0} item(s)
+No se puede copiar una carpeta dentro de sí misma	A folder cannot be copied into itself
+Fallaron {0} elemento(s): {1}	{0} item(s) failed: {1}
+No se pudo crear {0}	Could not create {0}
+Shizuku no está listo. Actívalo desde Inicio.	Shizuku is not ready. Enable it from Home.
+Sin privilegios	No privileges
+Fallo de conexión ADB tras {0} intentos	ADB connection failed after {0} attempts
+Android 17 bloqueó pm uninstall para apps de sistema (solo root). 	Android 17 blocked pm uninstall for system apps (root only). 
+Se intentará deshabilitar (pm disable-user) como alternativa de debloat.	Disabling (pm disable-user) will be tried as a debloat alternative.
+Este fabricante/Android 17 no permite deshabilitar apps de sistema vía pm. 	This manufacturer/Android 17 does not allow disabling system apps via pm. 
+Prueba Suspender, Ocultar o Force-stop.	Try Suspend, Hide or Force-stop.
+Android no deja que el shell deshabilite esta app (la protege el sistema). 	Android does not let the shell disable this app (it is protected by the system). 
+La protege una política del dispositivo (administrador). No se puede quitar.	It is protected by a device policy (administrator). It cannot be removed.
+Hay una restricción de usuario que impide desinstalarla.	A user restriction prevents uninstalling it.
+El sistema rechazó la desinstalación. Prueba Congelar (Suspender/Ocultar) en vez de desinstalar.	The system rejected the uninstall. Try Freeze (Suspend/Hide) instead of uninstalling.
+La app ya no está instalada para el usuario 0.	The app is no longer installed for user 0.
+El sistema no reconoce ese paquete.	The system does not recognize that package.
+Error desconocido	Unknown error
+{0} (código {1})	{0} (code {1})
+Fallo de conexión ADB	ADB connection failed
+No se pudo listar paquetes	Could not list packages
+Nombre de paquete inválido	Invalid package name
+Usa Congelar → Suspender u Ocultar.	Use Freeze → Suspend or Hide.
+Fallo disable-user	disable-user failed
+Deshabilitado: {0}	Disabled: {0}
+El sistema no aplicó el cambio. {0}	The system did not apply the change. {0}
+Sin respuesta de pm.	No response from pm.
+Habilitado: {0}	Enabled: {0}
+Desinstalado para usuario 0: {0}	Uninstalled for user 0: {0}
+Se ejecutó, pero {0} sigue instalada (posible update de app de sistema): 	It ran, but {0} is still installed (possible system app update): 
+vuelve a desinstalar para quitar la versión base.	uninstall again to remove the base version.
+Android 17 bloqueó uninstall; deshabilitada como debloat: {0} 	Android 17 blocked uninstall; disabled as debloat: {0} 
+(usa Habilitar o Reinstalar para revertir)	(use Enable or Reinstall to revert)
+Android 17 bloqueó uninstall y disable; ocultada (hide): {0}. 	Android 17 blocked uninstall and disable; hidden (hide): {0}. 
+Usa «Mostrar» (unhide) para revertir.	Use «Show» (unhide) to revert.
+Android 17 bloqueó uninstall de system apps. 	Android 17 blocked uninstalling system apps. 
+Disable y Hide también fallaron. 	Disable and Hide failed too. 
+Prueba Congelar → Suspender o Force-stop. 	Try Freeze → Suspend or Force-stop. 
+Detalle: {0}	Details: {0}
+Reinstalado: {0}	Reinstalled: {0}
+No se pudo reinstalar {0}	Could not reinstall {0}
+El sistema dijo OK pero {0} no aparece instalada.	The system said OK but {0} does not appear as installed.
+Desinstalada para el usuario 0: {0}	Uninstalled for user 0: {0}
+Deshabilitada: {0}	Disabled: {0}
+Ningún método funcionó. 	No method worked. 
+Desinstalar: {0}. 	Uninstall: {0}. 
+falló	failed
+Deshabilitar: {0}. 	Disable: {0}. 
+Congelar: {0}	Freeze: {0}
+segundo plano restringido	background restricted
+standby restringido	standby restricted
+proceso detenido	process stopped
+Congelada: {0} ({1})	Frozen: {0} ({1})
+el sistema rechazó suspender, restringir y detener la app	the system refused to suspend, restrict and stop the app
+Restaurada: {0}	Restored: {0}
+el sistema no aceptó ninguna orden	the system did not accept any command
+Disable bloqueado (Android 17/OEM); suspendido en su lugar: {0}	Disable blocked (Android 17/OEM); suspended instead: {0}
+Hide falló; deshabilitado en su lugar: {0}	Hide failed; disabled instead: {0}
+Suspend falló; force-stop + segundo plano restringido: {0}	Suspend failed; force-stop + background restricted: {0}
+Fallo al ejecutar {0}	Failed to run {0}
+Force-stop aplicado: {0}	Force-stop applied: {0}
+Deshabilitado (disable-user): {0}	Disabled (disable-user): {0}
+Oculto (hide): {0}	Hidden (hide): {0}
+Visible de nuevo (unhide): {0}	Visible again (unhide): {0}
+Suspendido: {0}	Suspended: {0}
+Suspensión quitada: {0}	Suspension removed: {0}
+Segundo plano restringido: {0}	Background restricted: {0}
+Segundo plano permitido: {0}	Background allowed: {0}
+El comando terminó con código {0}	The command ended with code {0}
+Shizuku listo	Shizuku ready
+Sin privilegios elevados	No elevated privileges
+Shizuku no está listo	Shizuku is not ready
+Shizuku no listo: {0}	Shizuku not ready: {0}
+newProcess inaccesible	newProcess inaccessible
+Fallo Shizuku	Shizuku failure
+Premium activo ✓	Premium active ✓
+Modo Demo (límites activos)	Demo mode (limits active)
+Gratis / sin desbloquear	Free / not unlocked
+Bóvedas y archivos ilimitados	Unlimited vaults and files
+Demo: máximo {0} bóveda y {1} archivos por bóveda	Demo: up to {0} vault and {1} files per vault
+Análisis de dispositivo	Device analysis
+Detecta cuellos de botella de software y ofrece recomendaciones locales.	Detects software bottlenecks and offers local recommendations.
+Estado: comprobando Premium...	Status: checking Premium...
+Ejecutar análisis local	Run local analysis
+Esta función requiere Premium. Instala la llave com.leaf.installer.key	This feature requires Premium. Install the key com.leaf.installer.key
+Premium activo ✓ — Análisis disponible	Premium active ✓ — Analysis available
+🔒 Requiere Premium — Instala la APK llave para desbloquear	🔒 Requires Premium — Install the key APK to unlock
+Analizando dispositivo...	Analyzing device...
+Análisis completado	Analysis complete
+RAM baja ({0} MB libres). Considera congelar o forzar el cierre de apps en segundo plano.	Low RAM ({0} MB free). Consider freezing or force-closing background apps.
+Almacenamiento crítico ({0} GB libres). Desinstala apps grandes o limpia caché.	Critical storage ({0} GB free). Uninstall large apps or clear cache.
+Apps grandes detectadas. Revisa las de mayor tamaño y desinstala las que no uses.	Large apps detected. Review the biggest ones and uninstall those you don't use.
+Usa la sección Debloat para desactivar bloatware del sistema de forma segura.	Use the Debloat section to safely disable system bloatware.
+Congelar apps (pm disable-user) reduce consumo de batería y RAM sin desinstalar.	Freezing apps (pm disable-user) reduces battery and RAM use without uninstalling.
+Dormir apps agresivamente con 'app standby' o force-stop ayuda en dispositivos con poca RAM.	Putting apps to sleep aggressively with 'app standby' or force-stop helps on low-RAM devices.
+Memoria RAM	RAM
+Total: {0} MB\nDisponible: {1} MB\nUso aproximado: {2}%	Total: {0} MB\nAvailable: {1} MB\nApproximate use: {2}%
+Almacenamiento interno	Internal storage
+Total: {0} GB\nLibre: {1} GB	Total: {0} GB\nFree: {1} GB
+Apps de usuario más pesadas (APK)	Heaviest user apps (APK)
+Recomendaciones	Recommendations
+Selecciona APK / XAPK / APKS / APKM	Select APK / XAPK / APKS / APKM
+Necesitas Shizuku activo	You need Shizuku running
+Cargando…	Loading…
+{0} apps de usuario	{0} user apps
+Desinstalar (user 0)	Uninstall (user 0)
+Deshabilitar	Disable
+Habilitar	Enable
+Ocultar	Hide
+Mostrar	Show
+Fallo: {0}	Failed: {0}
+Preparando archivo…	Preparing file…
+No se pudo abrir el archivo	Could not open the file
+Error al leer: {0}	Read error: {0}
+Instalando…	Installing…
+Instalado correctamente.	Installed successfully.
+No se pudo instalar: {0}	Could not install: {0}
+eliminada	removed
+deshabilitada	disabled
+congelada	frozen
+activa	active
+Activas	Active
+Congeladas	Frozen
+Eliminadas	Removed
+Shizuku listo · {0}. Toca una app para ver opciones.	Shizuku ready · {0}. Tap an app to see options.
+Shizuku no listo: puedes explorar, pero para actuar actívalo desde Inicio.	Shizuku not ready: you can browse, but to act, enable it from Home.
+Cargando apps…	Loading apps…
+Activas ({0})	Active ({0})
+Congeladas ({0})	Frozen ({0})
+Eliminadas ({0})	Removed ({0})
+No se encontraron apps.	No apps found.
+No hay apps eliminadas para el usuario 0.	There are no removed apps for user 0.
+No hay apps congeladas.	There are no frozen apps.
+Sin resultados.	No results.
+Reinstalar (usuario 0)	Reinstall (user 0)
+Ver información	View info
+Restaurar (descongelar)	Restore (unfreeze)
+Quitar (automático)	Remove (automatic)
+Congelar…	Freeze…
+Riesgo: {0}	Risk: {0}
+Cerrar	Close
+PELIGRO: quitar esto puede dejar el teléfono sin funcionar (sin pantalla de inicio, sin llamadas o sin arrancar). No lo hagas salvo que sepas cómo recuperarlo.	DANGER: removing this may leave the phone unusable (no home screen, no calls or unable to boot). Don't do it unless you know how to recover.
+Solo para usuarios avanzados: puede romper funciones del sistema. Considera Congelar primero, que es reversible.	Advanced users only: it may break system features. Consider Freeze first, which is reversible.
+No hay datos de esta app. Prueba primero con Congelar.	There is no data about this app. Try Freeze first.
+Quitar {0}	Remove {0}
+Se prueba en orden:\n1 · Desinstalar para el usuario 0\n2 · Si falla, deshabilitar\n3 · Si también falla, congelar para que no gaste RAM\n\nTodo es reversible: la encontrarás en Eliminadas o Congeladas.	Tried in order:\n1 · Uninstall for user 0\n2 · If it fails, disable\n3 · If that fails too, freeze so it doesn't use RAM\n\nEverything is reversible: you'll find it under Removed or Frozen.
+Quitar	Remove
+¿Seguro?	Are you sure?
+{0} está marcada como PELIGROSA. Confirma que entiendes el riesgo.	{0} is marked as DANGEROUS. Confirm that you understand the risk.
+Sí, quitar	Yes, remove
+Cancelar	Cancel
+Quedó desinstalada. Puedes reinstalarla desde la pestaña Eliminadas.	It was uninstalled. You can reinstall it from the Removed tab.
+No se pudo desinstalar, así que quedó deshabilitada. Está en la pestaña Congeladas.	It could not be uninstalled, so it was disabled. It is in the Frozen tab.
+No se pudo desinstalar ni deshabilitar, así que quedó congelada: suspendida y sin gastar RAM. Está en la pestaña Congeladas.	It could not be uninstalled or disabled, so it was frozen: suspended and not using RAM. It is in the Frozen tab.
+Restaurando {0}…	Restoring {0}…
+Congelar {0}	Freeze {0}
+Calculando hash…	Calculating hash…
+No se pudo leer la información: {0}	Could not read the information: {0}
+Nombre: {0}	Name: {0}
+Paquete: {0}	Package: {0}
+Versión: {0} ({1})	Version: {0} ({1})
+Peso del APK: {0}	APK size: {0}
+SDK mínimo / objetivo: {0} / {1}	Min / target SDK: {0} / {1}
+Tipo: {0}{1}	Type: {0}{1}
+sistema	system
+usuario	user
+ (actualizada)	 (updated)
+Ruta: {0}	Path: {0}
+Firma (SHA-256 del certificado):	Signature (certificate SHA-256):
+Hash del APK (SHA-256):	APK hash (SHA-256):
+Información	Information
+1 · Desinstalar	1 · Uninstall
+Quitarla para el usuario 0	Remove it for user 0
+2 · Deshabilitar	2 · Disable
+Si falla desinstalar: pm disable-user	If uninstall fails: pm disable-user
+3 · Congelar	3 · Freeze
+Si falla todo: suspender y detener para que no gaste RAM	If everything fails: suspend and stop it so it doesn't use RAM
+Quitando {0}	Removing {0}
+Carpeta	Folder
+No hay APK / XAPK / APKS / APKM en esta carpeta	There are no APK / XAPK / APKS / APKM files in this folder
+Carpeta vacía	Empty folder
+Instalar	Install
+{0}\n\n¿Instalar este paquete con Shizuku?	{0}\n\nInstall this package with Shizuku?
+Shizuku no está listo. Ve a Inicio y actívalo.	Shizuku is not ready. Go to Home and enable it.
+Instalado correctamente	Installed successfully
+Borrar instalador	Delete installer
+¿Borrar {0} del almacenamiento?	Delete {0} from storage?
+Borrar	Delete
+Conservar	Keep
+Abre la app Shizuku e iníciala (ADB o root).	Open the Shizuku app and start it (ADB or root).
+Shizuku ya está listo.	Shizuku is already ready.
+Estado: Shizuku listo	Status: Shizuku ready
+Estado: Shizuku corriendo · falta permiso	Status: Shizuku running · permission missing
+Estado: Shizuku instalado · no está activo	Status: Shizuku installed · not active
+Estado: Shizuku no instalado	Status: Shizuku not installed
+Conceder permiso Shizuku	Grant Shizuku permission
+Abrir / activar Shizuku	Open / enable Shizuku
+Instalar Shizuku	Install Shizuku
+Inicio	Home
+Archivos	Files
+Ajustes	Settings
+Preparando la llave Premium…	Preparing the Premium key…
+No se pudo leer el archivo.	Could not read the file.
+Llave instalada. Premium activado.	Key installed. Premium activated.
+IDIOMA	LANGUAGE
+Cambia el idioma de toda la app al instante.	Changes the language of the whole app instantly.
+Personalizar interfaz	Customize interface
+Tema, colores, radios y blur	Theme, colors, radii and blur
+Guía rápida de Leaf Installer	Quick guide to Leaf Installer
+Bóvedas y archivos ilimitados, selector de colores, control de blur y análisis del dispositivo.	Unlimited vaults and files, color picker, blur control and device analysis.
+Premium ya está activo.	Premium is already active.
+Activar Premium	Activate Premium
+Atrás	Back
+Color primario	Primary color
+Color secundario	Secondary color
+Color terciario	Tertiary color
+Colores	Colors
+Colores (Premium 🔒)	Colors (Premium 🔒)
+Color picker y blur requieren Premium.\nInstala la APK llave (com.leaf.installer.key).	Color picker and blur require Premium.\nInstall the key APK (com.leaf.installer.key).
+Nombre del archivo (sin extensión)	File name (without extension)
+Formato	Format
+Nivel de compresión	Compression level
+Contraseña (opcional, AES-256)	Password (optional, AES-256)
+Repite la contraseña	Repeat the password
+Apps · Instalar / Congelar	Apps · Install / Freeze
+Instala APKs vía ADB/Shizuku y congela apps en distintos grados (disable, force-stop, hide).	Installs APKs via ADB/Shizuku and freezes apps at different levels (disable, force-stop, hide).
+Instalar APK (selector)	Install APK (picker)
+Listar apps de usuario (para congelar)	List user apps (to freeze)
+Elige una acción arriba.	Choose an action above.
+Toca una app para ver sus opciones.	Tap an app to see its options.
+Buscar por nombre o paquete	Search by name or package
+Guardar	Save
+Buscar	Find
+Ajuste de línea	Word wrap
+Reemplazar por	Replace with
+Reemplazar	Replace
+Todo	All
+Leaf necesita Acceso a todos los archivos para explorar y editar tu almacenamiento.	Leaf needs All files access to browse and edit your storage.
+Conceder acceso	Grant access
+↑ Subir	↑ Up
+Ubicaciones	Locations
++ Nuevo	+ New
+Pegar	Paste
+Ordenar	Sort
+Ocultos	Hidden
+Comprimir	Compress
+Extraer	Extract
+Cifrar	Encrypt
+Descifrar	Decrypt
+Copiar	Copy
+Mover	Move
+Renombrar	Rename
+Gestor todo-en-uno · Debloat · ADB · Archivos · Vault	All-in-one manager · Debloat · ADB · Files · Vault
+Estado: comprobando ADB...	Status: checking ADB...
+ADB propio	Own ADB
+Se empareja una sola vez. Funciona en el propio teléfono, sin internet (necesita Wi-Fi conectado).	Pair only once. Works on the phone itself, without internet (needs Wi-Fi connected).
+1 · Emparejar ADB (con notificación)	1 · Pair ADB (with notification)
+2 · Conectar ADB ahora	2 · Connect ADB now
+Permitir autoactivación (WRITE_SECURE_SETTINGS)	Allow auto-activation (WRITE_SECURE_SETTINGS)
+Conectar ADB al encender el teléfono	Connect ADB when the phone boots
+Otras opciones	Other options
+Usar Shizuku (alternativa)	Use Shizuku (alternative)
+Análisis de dispositivo (Premium)	Device analysis (Premium)
+Módulos	Modules
+• Debloat (estilo Canta)\n• Instalar / congelar apps (estilo App Manager)\n• Archivos: comprimir, ver, editar, encriptar (estilo zArchiver)\n• Vault: base de datos local tipo KeePass	• Debloat (Canta style)\n• Install / freeze apps (App Manager style)\n• Files: compress, view, edit, encrypt (zArchiver style)\n• Vault: local KeePass-style database
+Colores, radios y blur. Los controles avanzados requieren Premium.	Colors, radii and blur. Advanced controls require Premium.
+Hojas animadas (desactívalas para ver el fondo del sistema)	Animated leaves (turn them off to see the system wallpaper)
+Colores (Premium)	Colors (Premium)
+Primario	Primary
+Secundario	Secondary
+Terciario	Tertiary
+Radio de esquinas (dp)	Corner radius (dp)
+Aplicar y volver	Apply and go back
+Volver sin guardar	Go back without saving
+Bóvedas cifradas locales estilo KeePassDX	Local encrypted vaults in KeePassDX style
+Estado: —	Status: —
+Demo: 1 bóveda · 5 archivos	Demo: 1 vault · 5 files
+Bóvedas: 0	Vaults: 0
+Tus bóvedas	Your vaults
+Aún no hay bóvedas. Crea una para empezar.	There are no vaults yet. Create one to get started.
+Activar modo demo (sin pago)	Activate demo mode (no payment)
+Crear bóveda nueva	Create new vault
+Premium (APK llave com.leaf.installer.key):\nbóvedas y archivos ilimitados, color picker, blur y análisis de dispositivo.	Premium (key APK com.leaf.installer.key):\nunlimited vaults and files, color picker, blur and device analysis.
+Es tu launcher (pantalla de inicio) actual	It is your current launcher (home screen)
+Es tu teclado activo: sin él no podrás escribir	It is your active keyboard: without it you won't be able to type
+Es tu app de SMS predeterminada	It is your default SMS app
+Es tu app de llamadas predeterminada	It is your default calling app
+Es el WebView del sistema: muchas apps lo usan para mostrar contenido	It is the system WebView: many apps use it to show content
+App instalada por el usuario	App installed by the user
+Corre con el UID del sistema: forma parte del núcleo de Android o del fabricante	Runs with the system UID: it is part of the core of Android or of the manufacturer
+Overlay de recursos (tema o adaptación del fabricante): puede cambiar la apariencia o el comportamiento del sistema	Resource overlay (theme or manufacturer adaptation): it can change the look or behavior of the system
+App persistente: el sistema la mantiene siempre en ejecución porque otras partes dependen de ella	Persistent app: the system keeps it running at all times because other parts depend on it
+Componente base de Android sin datos concretos: investiga antes de quitarla	Base Android component with no specific data: research before removing it
+App de sistema sin información. Prueba primero con Congelar (reversible)	System app with no information. Try Freeze first (reversible)
+Proveedor de datos del sistema (contactos, medios, ajustes, telefonía…): otras apps dependen de él	System data provider (contacts, media, settings, telephony…): other apps depend on it
+Componente interno del sistema	Internal system component
+Pila de red: sin ella se rompe la conectividad	Network stack: without it connectivity breaks
+Interfaz del sistema	System interface
+Alertas de emergencia (algunos países las exigen)	Emergency alerts (some countries require them)
+Servicio del sistema	System service
+Componente del chipset Qualcomm: puede afectar a datos móviles, GPS o cámara	Qualcomm chipset component: it may affect mobile data, GPS or camera
+Componente del chipset MediaTek: puede afectar a datos móviles, GPS o cámara	MediaTek chipset component: it may affect mobile data, GPS or camera
+Componente del fabricante del chip	Chip manufacturer component
+Núcleo de Android	Android core
+Es el usuario shell: sin él deja de funcionar ADB	It is the shell user: without it ADB stops working
+Teléfono y datos móviles	Phone and mobile data
+Ajustes del sistema	System settings
+Gestor de permisos	Permission manager
+Almacén de claves y certificados	Key and certificate store
+Acceso al almacenamiento externo	External storage access
+Gestor de llamadas	Call manager
+Proveedor de ubicación	Location provider
+Dispositivos de entrada	Input devices
+Bluetooth deja de funcionar	Bluetooth stops working
+NFC y pagos sin contacto dejan de funcionar	NFC and contactless payments stop working
+Pantalla de llamadas	Call screen
+Información médica y de emergencia	Medical and emergency information
+Instalador de apps del sistema	System app installer
+Selector de archivos del sistema: muchas apps lo usan	System file picker: many apps use it
+Teclado de AOSP	AOSP keyboard
+Launcher de AOSP	AOSP launcher
+Liberador de espacio del sistema	System storage cleaner
+Transferencia de archivos por USB (MTP)	USB file transfer (MTP)
+Configuración del operador: datos móviles y llamadas por Wi-Fi	Carrier configuration: mobile data and Wi-Fi calling
+Inicio de sesión en redes Wi-Fi con portal	Wi-Fi captive portal login
+Elemento seguro (pagos NFC)	Secure element (NFC payments)
+Menú SIM del operador	Carrier SIM menu
+Recorte de fondos de pantalla	Wallpaper cropping
+Reloj y alarmas	Clock and alarms
+Cámara de AOSP	AOSP camera
+Mensajes de AOSP	AOSP messages
+Huevo de Pascua de Android	Android Easter egg
+Servicio de impresión predeterminado	Default print service
+Cola de impresión	Print spooler
+Proveedor de marcadores	Bookmark provider
+Marcadores preinstalados del fabricante	Manufacturer preinstalled bookmarks
+Salvapantallas básico	Basic screensaver
+Salvapantallas de fotos	Photo screensaver
+Selector de fondos animados	Live wallpaper picker
+Trazas del sistema para desarrolladores	System traces for developers
+Visor de archivos HTML	HTML file viewer
+Ecualizador básico	Basic equalizer
+Grabadora de sonido	Sound recorder
+Calendario de AOSP	AOSP calendar
+Correo de AOSP	AOSP email
+Sincronización Exchange de AOSP	AOSP Exchange sync
+Calculadora de AOSP	AOSP calculator
+Galería de AOSP	AOSP gallery
+Reproductor de música de AOSP	AOSP music player
+Cuadro de búsqueda de AOSP	AOSP search box
+Entrenamiento de "Ok Google"	"Ok Google" training
+Servicios de Google Play: notificaciones, inicio de sesión, mapas y muchísimas apps dependen de esto	Google Play services: notifications, sign-in, maps and a huge number of apps depend on this
+Marco de servicios de Google	Google services framework
+Play Store: sin ella no hay instalaciones ni actualizaciones desde Play	Play Store: without it there are no installs or updates from Play
+Asistente de configuración inicial: quitarlo puede dar problemas tras restablecer el teléfono	Initial setup wizard: removing it can cause problems after a factory reset
+Búsqueda y Asistente de Google; algunos launchers dependen de él	Google Search and Assistant; some launchers depend on it
+Servicios extendidos de Android (sugerencias, notificaciones)	Extended Android services (suggestions, notifications)
+Servicios compartidos de Android	Shared Android services
+Voz de Google: la usan TalkBack y Maps	Google speech: used by TalkBack and Maps
+Sincronización de contactos con Google	Contacts sync with Google
+Sincronización de calendario con Google	Calendar sync with Google
+Google Wallet y pagos NFC	Google Wallet and NFC payments
+Teléfono de Google	Google Phone
+Contactos de Google	Google Contacts
+Mensajes de Google	Google Messages
+Reloj de Google	Google Clock
+Calendario de Google	Google Calendar
+Google Fotos	Google Photos
+Google Noticias	Google News
+Files de Google	Files by Google
+Google TV / Películas	Google TV / Movies
+Google Play Música	Google Play Music
+Calculadora de Google	Google Calculator
+Envío de comentarios a Google	Sending feedback to Google
+Inicialización única tras configurar el teléfono	One-time initialization after setting up the phone
+Configuración de socios de Google	Google partner setup
+Recomendaciones de impresoras	Printer recommendations
+Chrome: si es tu único navegador, tendrás que instalar otro	Chrome: if it is your only browser, you'll have to install another one
+Servicio de Bixby	Bixby service
+Game Optimizing Service: gestiona rendimiento y temperatura en juegos	Game Optimizing Service: manages performance and temperature in games
+Consejos de Samsung	Samsung Tips
+Centro de stickers	Sticker center
+Instalador de Galaxy Wearable	Galaxy Wearable installer
+Modos y rutinas	Modes and routines
+Teléfono de Samsung	Samsung Phone
+Mensajes de Samsung	Samsung Messages
+Contactos de Samsung	Samsung Contacts
+Reloj de Samsung	Samsung Clock
+One UI Home (launcher de Samsung)	One UI Home (Samsung launcher)
+Telemetría de MIUI	MIUI telemetry
+Servicio de anuncios de MIUI	MIUI ads service
+GetApps (tienda de Xiaomi)	GetApps (Xiaomi store)
+Informes de errores de MIUI	MIUI bug reports
+Servicios de apps rápidas	Quick apps services
+Mi Música	Mi Music
+Servicio de juegos de Xiaomi	Xiaomi game service
+Páginas amarillas de MIUI	MIUI Yellow Pages
+Clima de MIUI	MIUI Weather
+Notas de MIUI	MIUI Notes
+Copia de seguridad en Mi Cloud	Mi Cloud backup
+Servicio de notificaciones push de Xiaomi	Xiaomi push notification service
+Galería de MIUI	MIUI Gallery
+Gestor de archivos de MIUI	MIUI File Manager
+Seguridad de MIUI: gestiona permisos, batería y autoinicio	MIUI Security: manages permissions, battery and autostart
+Launcher de MIUI	MIUI Launcher
+Servicio de rendimiento y energía de MIUI	MIUI performance and power service
+Facebook App Manager (instalador en segundo plano)	Facebook App Manager (background installer)
+Servicios de Facebook	Facebook services
+Activación de Netflix	Netflix activation
+SwiftKey (teclado)	SwiftKey (keyboard)
+Nivel 1 · Detener (force-stop)	Level 1 · Stop (force-stop)
+Cierra el proceso ahora. La app sigue instalada y puede volver a arrancar al abrirla o por otra app.	Closes the process now. The app stays installed and may start again when opened or by another app.
+Nivel 2 · Restringir segundo plano	Level 2 · Restrict background
+Le prohíbe correr en segundo plano (appops). Se abre normal, pero no gasta batería ni datos cuando no la usas.	Forbids it from running in the background (appops). It opens normally, but it doesn't use battery or data when you aren't using it.
+Nivel 3 · Suspender	Level 3 · Suspend
+pm suspend: el icono se ve gris, no se puede abrir y no manda notificaciones. Los datos se conservan.	pm suspend: the icon turns gray, it can't be opened and it sends no notifications. Data is kept.
+Nivel 4 · Deshabilitar	Level 4 · Disable
+pm disable-user: la app no arranca ni responde a otras apps. En Android 17/OEM a veces está bloqueado; se intenta Suspender como fallback.	pm disable-user: the app doesn't start or respond to other apps. On Android 17/OEM it is sometimes blocked; Suspend is tried as a fallback.
+Nivel 5 · Ocultar (el más agresivo)	Level 5 · Hide (the most aggressive)
+pm hide: el sistema la trata como no instalada para el usuario. Si falla, se intenta disable-user.	pm hide: the system treats it as not installed for the user. If it fails, disable-user is tried.
+↩ Permitir segundo plano	↩ Allow background
+Quita la restricción del nivel 2.	Removes the level 2 restriction.
+↩ Quitar suspensión	↩ Remove suspension
+Revierte el nivel 3.	Reverts level 3.
+↩ Habilitar	↩ Enable
+Reactiva un paquete deshabilitado (revierte el nivel 4).	Reactivates a disabled package (reverts level 4).
+↩ Mostrar	↩ Show
+pm unhide: revierte el nivel 5.	pm unhide: reverts level 5.
+Reactiva el paquete	Reactivates the package
+Desinstalar (usuario 0)	Uninstall (user 0)
+pm uninstall -k --user 0. En Android 17 (system) hace fallback a disable-user / hide	pm uninstall -k --user 0. On Android 17 (system) it falls back to disable-user / hide
+Reinstalar (install-existing)	Reinstall (install-existing)
+pm install-existing — restaura tras uninstall de usuario	pm install-existing — restores after a user uninstall
+Seguro	Safe
+Precaución	Caution
+Experto	Expert
+Peligroso	Dangerous
+Sin datos	No data
+Inicia Shizuku desde su app (ADB o root) y vuelve a Leaf.	Start Shizuku from its app (ADB or root) and come back to Leaf.
+No se pudo abrir la app de Shizuku.	Could not open the Shizuku app.
+Shizuku bloqueó la petición. Concede el permiso a Leaf desde la app Shizuku.	Shizuku blocked the request. Grant Leaf the permission from the Shizuku app.
+No se pudo pedir el permiso de Shizuku.	Could not request the Shizuku permission.
+Abrir Shizuku	Open Shizuku
+ADB propio (experimental)	Own ADB (experimental)
+Muestra su tarjeta en Inicio. Todavía está en desarrollo.	Shows its card on Home. It is still in development.
+Del tema	From theme
+Blanco	White
+Negro	Black
+Velocidad de animaciones: {0}×	Animation speed: {0}×
+Gestor todo en uno · Debloat · Apps · Archivos	All-in-one manager · Debloat · Apps · Files
+Pensado para funcionar en el propio teléfono, sin internet. Todavía está en desarrollo y no se puede usar.	Meant to work on the phone itself, without internet. It is still in development and cannot be used yet.
+Color del texto	Text color
+Paneles oscuros (se leen bien sobre cualquier fondo)	Dark panels (readable on any background)
+Velocidad de animaciones: 1.0×	Animation speed: 1.0×
+0 = sin animaciones · 1 = normal · 10 = diez veces más rápido	0 = no animations · 1 = normal · 10 = ten times faster
+Propio	Custom
+Empezar	Get started
+Aceptar	OK
+Instaladas	Installed
+El paquete no es compatible con la arquitectura de este teléfono	This package is not compatible with this phone’s architecture
+No se encontraron APK válidos en el paquete	No valid APKs found in the package
+App instalada, pero falló la copia de los datos OBB	App installed, but copying the OBB data failed
+¿Quieres instalar esta app?	Do you want to install this app?
+Cuidado: es una versión anterior a la instalada.	Warning: this is older than the installed version.
+Actualizar	Update
+¿Quieres actualizar esta app?	Do you want to update this app?
+Android está verificando e instalando…	Android is verifying and installing…
+Copiando… {0} %	Copying… {0} %
+Reintentar	Retry
+Abrir	Open
+Pulsa atrás para conservar el instalador.	Press back to keep the installer.
+Instalar APK	Install APK
+Mantén pulsado para elegir varios	Long-press to select several
+Instalar ({0})	Install ({0})
+{0} apps en la fila	{0} apps in the queue
+versión anterior	older version
+Se instalarán una detrás de otra.	They will be installed one after another.
+Instalar todo	Install all
+Parar al terminar esta	Stop after this one
+Instaladas {0} de {1}	Installed {0} of {1}
+Borrar instaladores	Delete installers
+La llave no es válida para esta copia de Leaf.	This key is not valid for this copy of Leaf.
+Los colores de acento y el blur requieren Premium.\nInstala la APK llave (com.leaf.installer.key).	Accent colors and blur require Premium.\nInstall the key APK (com.leaf.installer.key).

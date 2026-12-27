@@ -1,0 +1,45 @@
+<h2>Leaf Installer</h2>
+<p>Ein Alles-in-einem-Manager für dein Telefon: Entferne unnötige Apps (Debloat), installiere und friere Apps ein und durchsuche deine Dateien. Alles läuft lokal; die App fordert keine Internet-Berechtigung an.</p>
+
+<h2>Erste Schritte</h2>
+<p>Leaf nutzt <b>Shizuku</b>, um ohne Root erhöhte Berechtigungen zu bekommen. Unter <b>Start</b> siehst du den Status: Ist Shizuku nicht installiert, nicht aktiv oder fehlt die Berechtigung, führt dich die Schaltfläche unter „Weitere Optionen“ durch den jeweiligen Fall.</p>
+
+<h2>Die Tabs</h2>
+<ul>
+<li><b>Start</b>: Shizuku-Status und Schnellzugriffe.</li>
+<li><b>Debloat</b>: listet System-Apps mit ihrem Risikoniveau und teilt sie in Aktiv, Eingefroren und Entfernt auf.</li>
+<li><b>Apps</b>: installiert APK-, XAPK-, APKS- oder APKM-Dateien und listet deine Nutzer-Apps.</li>
+<li><b>Dateien</b>: durchsuchen, komprimieren, entpacken, verschlüsseln, kopieren, verschieben und bearbeiten.</li>
+<li><b>Einstellungen</b>: Sprache, Oberfläche anpassen, diese README und Premium.</li>
+</ul>
+
+<h2>Debloat: So wird eine App entfernt</h2>
+<p>Seit Android 16 ist <b>pm uninstall</b> für System-Apps ohne Root meist blockiert. Deshalb probiert „Entfernen (automatisch)“ eine Reihenfolge und stoppt beim ersten Schritt, der funktioniert:</p>
+<ul>
+<li><b>1 · Deinstallieren</b> für Benutzer 0 (die APK bleibt im System).</li>
+<li><b>2 · Deaktivieren</b> mit pm disable-user, falls das Deinstallieren fehlschlägt.</li>
+<li><b>3 · Einfrieren</b>, falls auch das fehlschlägt: Hintergrundaktivität wird eingeschränkt, die App suspendiert und ihr Prozess gestoppt, damit sie keinen RAM verbraucht.</li>
+</ul>
+<p>Alles ist umkehrbar: Eine deinstallierte App kommt über <b>Entfernt</b> zurück (Neu installieren), eine deaktivierte oder eingefrorene über <b>Eingefroren</b> (Wiederherstellen).</p>
+
+<h2>Risikoniveaus</h2>
+<p><b>Sicher</b>, <b>Vorsicht</b>, <b>Experte</b> und <b>Gefährlich</b>. Das Risiko wird auf deinem eigenen Telefon berechnet: Dein Launcher, deine Tastatur, deine SMS- und Telefon-App und die System-WebView erscheinen immer als Gefährlich. Im Zweifel erst einfrieren, dann deinstallieren.</p>
+
+<h2>Einfrieren in Stufen</h2>
+<p>Im Menü einer App bietet „Einfrieren…“ fünf Stufen, von mild bis radikal: stoppen, Hintergrund einschränken, suspendieren, deaktivieren und ausblenden. Jede Stufe hat einen eigenen Befehl zum Rückgängigmachen.</p>
+
+<h2>Premium</h2>
+<p>Premium schaltet Akzentfarben und die Blur-Steuerung frei. Aktiviert wird es durch Installieren der „Schlüssel“-APK (com.leaf.installer.key). Tippe in den Einstellungen auf <b>Premium aktivieren</b>, wähle die Schlüsseldatei aus und Leaf installiert sie für dich.</p>
+
+<h2>Aussehen</h2>
+<p>Das Standardthema <b>Cristal</b> (Glas) ist völlig transparent und ohne Farbstich. Unter „Oberfläche anpassen“ kannst du andere Themen wählen, den animierten Flüssig-Hintergrund einschalten sowie Radien und Blur einstellen. Wenn du ein Feld berührst, erscheint ein Flüssigkeitstropfen, der sich beim Loslassen auflöst.</p>
+
+<h2>Sprache</h2>
+<p>Einstellungen → Sprache: Español, English oder Deutsch. Die Änderung gilt sofort für die ganze App.</p>
+
+<h2>Wenn etwas schiefgeht</h2>
+<ul>
+<li>Schließt sich die App, siehst du beim nächsten Öffnen einen Bericht mit der Ursache und einer Schaltfläche zum Kopieren.</li>
+<li>Stoppt Shizuku (zum Beispiel nach einem Neustart), starte es in seiner eigenen App erneut.</li>
+<li>Das Entfernen kritischer System-Apps kann das Telefon unbrauchbar machen. Fasse als Gefährlich markierte Apps nicht an, wenn du nicht weißt, wie man sie wiederherstellt.</li>
+</ul>
